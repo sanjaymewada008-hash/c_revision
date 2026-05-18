@@ -12,4 +12,8 @@ int main()
         printf("\n");
     }
     return 0;
-}`
+}
+
+// git add .
+// git commit -m "Added a C program to print a pattern"
+// git push origin main
