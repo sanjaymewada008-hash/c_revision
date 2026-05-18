@@ -17,3 +17,4 @@ int main()
 // git add . add
 // git commit -m "Added a C program to print a pattern"
 // git push origin main
+// git reset --hard
